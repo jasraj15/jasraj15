@@ -151,11 +151,11 @@ const Jasraj = {
 </p>
 
 <p align="center">
-  <i>Currently on repeat • Pop Culture • Late-night energy</i>
+  <i>Currently on repeat • Nanku </i>
 </p>
 
 <p align="center">
-  🎶 Karan Aujla • AUJLA SZN 1
+  🎶 Pyar N' Stuff
 </p>
 
 ---
