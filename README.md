@@ -147,7 +147,7 @@ const Jasraj = {
 <h1>🎧 Currently Playing</h1>
 
 <p align="center">
-  🎵 <b>AUJLA SZN 1</b>
+  🎵 Pyar N' Stuff</b>
 </p>
 
 <p align="center">
@@ -155,7 +155,7 @@ const Jasraj = {
 </p>
 
 <p align="center">
-  🎶 Pyar N' Stuff
+  🎶 Rubbers
 </p>
 
 ---
